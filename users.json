@@ -1,0 +1,10 @@
+{
+  "admin": {
+    "id": "fd0bb44b-8fdf-4eac-8a1f-a79052276048",
+    "username": "admin",
+    "email": "admin@company.com",
+    "role": "admin",
+    "hashed_password": "$2b$12$d9bwgV9xiJZLwt.yC5aV4.JWa3XKeL1wjuUlfs94fLxpR7nDnQs0S",
+    "created_at": "2026-02-12T11:32:40.154211"
+  }
+}
